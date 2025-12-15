@@ -1,0 +1,10 @@
+earn 'r t' 50
+redeem "r t" 49
+redeem 'r t" 49
+redeem 'r t' 49
+earn user123 al
+earn r t 49
+earn user123 57
+redeem user123 17
+earn 'r t' 50
+reedem "r t" 49
